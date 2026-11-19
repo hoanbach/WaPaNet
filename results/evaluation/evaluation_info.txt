@@ -1,0 +1,16 @@
+WaPa-Net Evaluation Information
+==================================================
+Model: WaPa-Net
+Checkpoint: checkpoints/wapanet_best.pth
+Device: cuda
+Batch size: 16
+Test samples: 38465
+Number of conditions: 49
+Elapsed time: 6.32 minutes
+Model parameters: 79,840
+
+Metrics:
+- Delta SNR
+- RMSE
+- PRD
+- SSIM
